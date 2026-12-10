@@ -67,10 +67,10 @@ a kernel on a board nobody ported it to. To keep up with the ideas, I gave them 
 </picture>
 
 <!-- activity:start -->
-- [`storagebits/lukarne-catalog`](https://github.com/storagebits/lukarne-catalog) · [Catalogue 2026-12-08T15:34Z](https://github.com/storagebits/lukarne-catalog/commit/4eb9b1379648ba7edabe06ece89f31ca65e8a396) <sub>today</sub>
-- [`storagebits/gigaplay`](https://github.com/storagebits/gigaplay) · [Gigaplay: browse Gigatron programs and play them on the real machine…](https://github.com/storagebits/gigaplay/commit/6f112c41b77867eb418824baba59648ad5ccbabe) <sub>12 days ago</sub>
-- [`storagebits/storagebits.github.io`](https://github.com/storagebits/storagebits.github.io) · [Redirect the root to the storagebits site](https://github.com/storagebits/storagebits.github.io/commit/ab5d6a7073c54b5a6796f9ca6ff09de1a6586f68) <sub>16 days ago</sub>
-- [`storagebits/ttlm`](https://github.com/storagebits/ttlm) · [The moth flips a coin on close calls, so answers vary; full name…](https://github.com/storagebits/ttlm/commit/8145635e38fab3654901f905c0228a12fcd54e55) <sub>16 days ago</sub>
+- [`storagebits/lukarne-catalog`](https://github.com/storagebits/lukarne-catalog) · [Catalogue 2026-12-09T18:00Z](https://github.com/storagebits/lukarne-catalog/commit/561ebbf1c48bbbc8d2c5e9e831e1891387f0043e) <sub>today</sub>
+- [`storagebits/gigaplay`](https://github.com/storagebits/gigaplay) · [Gigaplay: browse Gigatron programs and play them on the real machine…](https://github.com/storagebits/gigaplay/commit/6f112c41b77867eb418824baba59648ad5ccbabe) <sub>13 days ago</sub>
+- [`storagebits/storagebits.github.io`](https://github.com/storagebits/storagebits.github.io) · [Redirect the root to the storagebits site](https://github.com/storagebits/storagebits.github.io/commit/ab5d6a7073c54b5a6796f9ca6ff09de1a6586f68) <sub>17 days ago</sub>
+- [`storagebits/ttlm`](https://github.com/storagebits/ttlm) · [The moth flips a coin on close calls, so answers vary; full name…](https://github.com/storagebits/ttlm/commit/8145635e38fab3654901f905c0228a12fcd54e55) <sub>17 days ago</sub>
 - [`algotitanhq/exploded`](https://github.com/algotitanhq/exploded) · [From algotitanhq/docs/agents-md](https://github.com/algotitanhq/exploded/commit/c67306ef298bcd513deff8a6a4e9c370de79ecef) <sub>1 months ago</sub>
 - [`algotitanhq/tividrive-auth`](https://github.com/algotitanhq/tividrive-auth) · [Merge ALG-395: privacy policy in English first (alg-395-english-first)](https://github.com/algotitanhq/tividrive-auth/commit/3c3119f5b61a103f9a8993afc3de4b3786086f86) <sub>1 months ago</sub>
 <!-- activity:end -->
@@ -78,8 +78,8 @@ a kernel on a board nobody ported it to. To keep up with the ideas, I gave them 
 **Writing.** The stories behind the code are on [blok](https://blok.storagebits.workers.dev), in French, English and Spanish:
 
 <!-- posts:start -->
+- **[What does a parking algorithm look like in Montréal?](https://blok.storagebits.workers.dev/blog/trouvetaspot/)** <sub>Dec 8, 2026</sub><br/>145,352 signs, 1,556 distinct texts, arrows whose direction depends on the side of the street: reading a Montréal sign pole is a parsing…
 - **[usb-rea on a 3-key Sayo macropad: recorded sequences, replayed, then an AI creation studio](https://blok.storagebits.workers.dev/blog/sayo-rea/)** <sub>Dec 7, 2026</sub><br/>Recording the configurator's WebHID traffic, converting it into a usbmon capture for usb-rea, recovering the frame and its checksum, replaying…
-- **[Two micro:bit robots play cat and mouse, built in one evening](https://blok.storagebits.workers.dev/blog/microbrawl/)** <sub>Nov 15, 2026</sub><br/>Two micro:bit robots bought during Covid, a Raspberry Pi, a camera on the ceiling and ArUco markers printed on paper: in one evening, a robotics…
 <!-- posts:end -->
 
 <br>
