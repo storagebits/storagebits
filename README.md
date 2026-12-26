@@ -67,8 +67,8 @@ a kernel on a board nobody ported it to. To keep up with the ideas, I gave them 
 </picture>
 
 <!-- activity:start -->
-- [`storagebits/lukarne-catalog`](https://github.com/storagebits/lukarne-catalog) · [Catalogue 2026-12-25T11:36Z](https://github.com/storagebits/lukarne-catalog/commit/32974b9f9e25c0c0c7467ad695b823a9327522a9) <sub>today</sub>
-- [`storagebits/gigaplay`](https://github.com/storagebits/gigaplay) · [Gigaplay: browse Gigatron programs and play them on the real machine…](https://github.com/storagebits/gigaplay/commit/6f112c41b77867eb418824baba59648ad5ccbabe) <sub>29 days ago</sub>
+- [`storagebits/lukarne-catalog`](https://github.com/storagebits/lukarne-catalog) · [Catalogue 2026-12-26T11:03Z](https://github.com/storagebits/lukarne-catalog/commit/3d8660932381931a8173c6c8078406ec0570a853) <sub>today</sub>
+- [`storagebits/gigaplay`](https://github.com/storagebits/gigaplay) · [Gigaplay: browse Gigatron programs and play them on the real machine…](https://github.com/storagebits/gigaplay/commit/6f112c41b77867eb418824baba59648ad5ccbabe) <sub>1 months ago</sub>
 - [`storagebits/storagebits.github.io`](https://github.com/storagebits/storagebits.github.io) · [Redirect the root to the storagebits site](https://github.com/storagebits/storagebits.github.io/commit/ab5d6a7073c54b5a6796f9ca6ff09de1a6586f68) <sub>1 months ago</sub>
 - [`storagebits/ttlm`](https://github.com/storagebits/ttlm) · [The moth flips a coin on close calls, so answers vary; full name…](https://github.com/storagebits/ttlm/commit/8145635e38fab3654901f905c0228a12fcd54e55) <sub>1 months ago</sub>
 - [`algotitanhq/exploded`](https://github.com/algotitanhq/exploded) · [From algotitanhq/docs/agents-md](https://github.com/algotitanhq/exploded/commit/c67306ef298bcd513deff8a6a4e9c370de79ecef) <sub>1 months ago</sub>
