@@ -67,7 +67,7 @@ a kernel on a board nobody ported it to. To keep up with the ideas, I gave them 
 </picture>
 
 <!-- activity:start -->
-- [`storagebits/lukarne-catalog`](https://github.com/storagebits/lukarne-catalog) · [Catalogue 2027-01-01T12:52Z](https://github.com/storagebits/lukarne-catalog/commit/b29f991b2d127e50ad7208ee49e5ee276c778e04) <sub>today</sub>
+- [`storagebits/lukarne-catalog`](https://github.com/storagebits/lukarne-catalog) · [Catalogue 2027-01-02T11:36Z](https://github.com/storagebits/lukarne-catalog/commit/e2b3d1c9b5b0768443d35d671c713c2af3784414) <sub>today</sub>
 - [`storagebits/gigaplay`](https://github.com/storagebits/gigaplay) · [Gigaplay: browse Gigatron programs and play them on the real machine…](https://github.com/storagebits/gigaplay/commit/6f112c41b77867eb418824baba59648ad5ccbabe) <sub>1 months ago</sub>
 - [`storagebits/storagebits.github.io`](https://github.com/storagebits/storagebits.github.io) · [Redirect the root to the storagebits site](https://github.com/storagebits/storagebits.github.io/commit/ab5d6a7073c54b5a6796f9ca6ff09de1a6586f68) <sub>1 months ago</sub>
 - [`storagebits/ttlm`](https://github.com/storagebits/ttlm) · [The moth flips a coin on close calls, so answers vary; full name…](https://github.com/storagebits/ttlm/commit/8145635e38fab3654901f905c0228a12fcd54e55) <sub>1 months ago</sub>
